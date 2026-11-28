@@ -30,6 +30,11 @@
           "description": "Updates pertaining to the game mechanics or storyline.",
           "entries": [
             {
+              "date": "2026-11-26",
+              "displayDate": "November 26, 2026",
+              "text": "- Finished all setting backups and restoration features for Simulation Cluster. Cluster is now fully ready for Simulator Software integration.\n- Working on rules and boundaries for simulations."
+            },
+            {
               "date": "2026-11-07",
               "displayDate": "November 7, 2026",
               "text": "- All unreleased Souls have rough sketches of artwork complete.\n- All unreleased Souls have rough 3D model artwork complete."
