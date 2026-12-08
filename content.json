@@ -67,6 +67,11 @@
           "description": "Updates pertaining to the WebApp interface and metadata.",
           "entries": [
             {
+              "date": "2026-12-07",
+              "displayDate": "December 7, 2026",
+              "text": "- Integrated an NFC reader and passive RFID chips into the WebApp. Now instead of clicking a dropdown box and selecting the room, you just scan the physical room onto the NFC reader to display the room."
+            },
+            {
               "date": "2026-10-28",
               "displayDate": "October 28, 2026",
               "text": "- Generated and integrated the following narrations:\n5 entries for \"Don't Look Away\" event for \"The Doll Gallery\" room.\n6 entries for \"The Funeral Procession\" event for \"The Doll Gallery\" room.\n2 entries for \"The Porcelain Confession\" event for \"The Doll Gallery\" room.\n5 entries for \"The Tea is Still Warm\" event for \"The Doll Gallery\" room.",
