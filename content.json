@@ -30,6 +30,11 @@
           "description": "Updates pertaining to the game mechanics or storyline.",
           "entries": [
             {
+              "date": "2026-12-07",
+              "displayDate": "December 7, 2026",
+              "text": "- Built a revised Player Aid for playtesting."
+            },
+            {
               "date": "2026-12-05",
               "displayDate": "December 5, 2026",
               "text": "- Updated the rulebook and split it into two books: Play Manual and Advanced Manual."
