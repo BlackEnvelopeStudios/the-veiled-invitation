@@ -30,6 +30,11 @@
           "description": "Updates pertaining to the game mechanics or storyline.",
           "entries": [
             {
+              "date": "2026-12-09",
+              "displayDate": "December 9, 2026",
+              "text": "- Developed 8 rough sketches of tokens used in allocating Souls at the beginning of the game."
+            },
+            {
               "date": "2026-12-07",
               "displayDate": "December 7, 2026",
               "text": "- Built a revised Player Aid for playtesting."
