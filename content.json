@@ -30,6 +30,11 @@
           "description": "Updates pertaining to the game mechanics or storyline.",
           "entries": [
             {
+              "date": "2026-12-10",
+              "displayDate": "December 10, 2026",
+              "text": "- Sketched out 12 Soul Tokens."
+            },
+            {
               "date": "2026-12-09",
               "displayDate": "December 9, 2026",
               "text": "- Developed 8 rough sketches of tokens used in allocating Souls at the beginning of the game."
