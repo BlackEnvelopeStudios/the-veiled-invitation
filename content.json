@@ -30,6 +30,11 @@
           "description": "Updates pertaining to the game mechanics or storyline.",
           "entries": [
             {
+              "date": "2026-12-12",
+              "displayDate": "December 12, 2026",
+              "text": "- Finished sketching out all remaining Soul tokens.\n- Began refining soul tokens for 3D modeling."
+            },
+            {
               "date": "2026-12-10",
               "displayDate": "December 10, 2026",
               "text": "- Sketched out 12 Soul Tokens."
