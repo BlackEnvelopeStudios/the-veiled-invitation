@@ -30,6 +30,16 @@
           "description": "Updates pertaining to the game mechanics or storyline.",
           "entries": [
             {
+              "date": "2026-12-15",
+              "displayDate": "December 15, 2026",
+              "text": "-Designed and 3D printed \"Artifact Cooldown\" token.",
+              "image": {
+                "file": "e0f02da980b19d64bfcbef0a768c75ae4edef278c6f66218ac59023db65ad35f.png",
+                "alt": "Artifact Cooldown Token",
+                "caption": ""
+              }
+            },
+            {
               "date": "2026-12-12",
               "displayDate": "December 12, 2026",
               "text": "- Finished sketching out all remaining Soul tokens.\n- Began refining soul tokens for 3D modeling."
