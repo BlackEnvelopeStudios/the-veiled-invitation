@@ -102,6 +102,16 @@
           "description": "Updates pertaining to the WebApp interface and metadata.",
           "entries": [
             {
+              "date": "2026-12-15",
+              "displayDate": "December 15, 2026",
+              "text": "- Integrated new tabs for the WebApp. Introductions, Room Events, and Storyline Triggers.\n- Developed pages for all playtest soul introductions.\n- Incorporated narration and text (which appears as the narration reads it).\n- Incorporated souls image after narration is done.",
+              "image": {
+                "file": "fe93fa14073c85e06ef2fef60b348890358c5916fc6299708d697fe154278476.png",
+                "alt": "WebApp Tabs",
+                "caption": ""
+              }
+            },
+            {
               "date": "2026-12-07",
               "displayDate": "December 7, 2026",
               "text": "- Integrated an NFC reader and passive RFID chips into the WebApp. Now instead of clicking a dropdown box and selecting the room, you just scan the physical room onto the NFC reader to display the room."
