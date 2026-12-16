@@ -30,6 +30,16 @@
           "description": "Updates pertaining to the game mechanics or storyline.",
           "entries": [
             {
+              "date": "2026-12-16",
+              "displayDate": "December 16, 2026",
+              "text": "- Designed and 3D printed \"Potion Sickness\" tokens.",
+              "image": {
+                "file": "be825f2b61710b6405921bb43dd59e19d252d3ad80fde12b671b43e77fdfb5d1.png",
+                "alt": "Potion Sickness Token",
+                "caption": ""
+              }
+            },
+            {
               "date": "2026-12-15",
               "displayDate": "December 15, 2026",
               "text": "-Designed and 3D printed \"Artifact Cooldown\" token.",
