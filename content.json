@@ -102,6 +102,16 @@
           "description": "Updates pertaining to the WebApp interface and metadata.",
           "entries": [
             {
+              "date": "2026-12-16",
+              "displayDate": "December 16, 2026",
+              "text": "- Sharing a small video of the narration and text on the introductions.",
+              "image": {
+                "file": "ad95efb0d8f35fc8fd1d59bdeed6196555fa7beb0c0dc780218d2341622513b3.mp4",
+                "alt": "Narration Video",
+                "caption": ""
+              }
+            },
+            {
               "date": "2026-12-15",
               "displayDate": "December 15, 2026",
               "text": "- Integrated new tabs for the WebApp. Introductions, Room Events, and Storyline Triggers.\n- Developed pages for all playtest soul introductions.\n- Incorporated narration and text (which appears as the narration reads it).\n- Incorporated souls image after narration is done.",
