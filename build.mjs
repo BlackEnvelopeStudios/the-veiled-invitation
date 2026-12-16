@@ -143,7 +143,7 @@ function render(page, soul = null, creature = null, updateCategory = null) {
       ${updateCategory.entries?.length ? updateCategory.entries.map(entry => `<article class="update-entry">
         <h2><time datetime="${escape(entry.date)}">${escape(entry.displayDate)}</time></h2>
         <ul class="update-lines">${updateLines(entry).map((line, index) => `<li${entry.unmarkedLines?.includes(index) ? ' class="update-line-unmarked"' : ''}>${escape(line)}</li>`).join('')}</ul>
-        ${entry.image ? `<figure class="update-image"><img src="../../update-images/${escape(entry.image.file)}" alt="${escape(entry.image.alt)}" loading="lazy" decoding="async">${entry.image.caption ? `<figcaption>${escape(entry.image.caption)}</figcaption>` : ''}</figure>` : ''}
+        ${entry.image ? `<figure class="update-image">${entry.image.file.endsWith('.mp4') ? `<video controls playsinline preload="metadata" aria-label="${escape(entry.image.alt)}"><source src="../../update-images/${escape(entry.image.file)}" type="video/mp4">Your browser cannot play this video. <a href="../../update-images/${escape(entry.image.file)}">Download video</a>.</video>` : `<img src="../../update-images/${escape(entry.image.file)}" alt="${escape(entry.image.alt)}" loading="lazy" decoding="async">`}${entry.image.caption ? `<figcaption>${escape(entry.image.caption)}</figcaption>` : ''}</figure>` : ''}
       </article>`).join('\n') : '<p>No updates posted yet.</p>'}
     </section>` : creature ? `
     <article class="creature-profile" aria-labelledby="creature-title">
@@ -303,7 +303,7 @@ await copyFile(path.join(root, 'styles.css'), path.join(output, 'styles.css'));
 for (const category of content.pages.find(page => page.slug === 'updates')?.categories ?? []) {
   for (const { image } of category.entries ?? []) {
     if (!image) continue;
-    if (!/^[a-f0-9]{64}\.(png|jpg|webp)$/.test(image.file)) throw new Error('Invalid update image filename');
+    if (!/^[a-f0-9]{64}\.(png|jpg|webp|mp4)$/.test(image.file)) throw new Error('Invalid update attachment filename');
     const directory = path.join(output, 'update-images');
     await mkdir(directory, { recursive: true });
     await copyFile(path.join(root, 'update-images', image.file), path.join(directory, image.file));
