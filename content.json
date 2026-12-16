@@ -30,6 +30,51 @@
           "description": "Updates pertaining to the game mechanics or storyline.",
           "entries": [
             {
+              "date": "2026-12-16",
+              "displayDate": "December 16, 2026",
+              "text": "- Designed and 3D printed \"Potion Sickness\" tokens.",
+              "image": {
+                "file": "be825f2b61710b6405921bb43dd59e19d252d3ad80fde12b671b43e77fdfb5d1.png",
+                "alt": "Potion Sickness Token",
+                "caption": ""
+              }
+            },
+            {
+              "date": "2026-12-15",
+              "displayDate": "December 15, 2026",
+              "text": "-Designed and 3D printed \"Artifact Cooldown\" token.",
+              "image": {
+                "file": "e0f02da980b19d64bfcbef0a768c75ae4edef278c6f66218ac59023db65ad35f.png",
+                "alt": "Artifact Cooldown Token",
+                "caption": ""
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "displayDate": "December 12, 2026",
+              "text": "- Finished sketching out all remaining Soul tokens.\n- Began refining soul tokens for 3D modeling."
+            },
+            {
+              "date": "2026-12-10",
+              "displayDate": "December 10, 2026",
+              "text": "- Sketched out 12 Soul Tokens."
+            },
+            {
+              "date": "2026-12-09",
+              "displayDate": "December 9, 2026",
+              "text": "- Developed 8 rough sketches of tokens used in allocating Souls at the beginning of the game."
+            },
+            {
+              "date": "2026-12-07",
+              "displayDate": "December 7, 2026",
+              "text": "- Built a revised Player Aid for playtesting."
+            },
+            {
+              "date": "2026-12-05",
+              "displayDate": "December 5, 2026",
+              "text": "- Updated the rulebook and split it into two books: Play Manual and Advanced Manual."
+            },
+            {
               "date": "2026-11-07",
               "displayDate": "November 7, 2026",
               "text": "- All unreleased Souls have rough sketches of artwork complete.\n- All unreleased Souls have rough 3D model artwork complete."
@@ -56,6 +101,21 @@
           "title": "WebApp Development",
           "description": "Updates pertaining to the WebApp interface and metadata.",
           "entries": [
+            {
+              "date": "2026-12-15",
+              "displayDate": "December 15, 2026",
+              "text": "- Integrated new tabs for the WebApp. Introductions, Room Events, and Storyline Triggers.\n- Developed pages for all playtest soul introductions.\n- Incorporated narration and text (which appears as the narration reads it).\n- Incorporated souls image after narration is done.",
+              "image": {
+                "file": "fe93fa14073c85e06ef2fef60b348890358c5916fc6299708d697fe154278476.png",
+                "alt": "WebApp Tabs",
+                "caption": ""
+              }
+            },
+            {
+              "date": "2026-12-07",
+              "displayDate": "December 7, 2026",
+              "text": "- Integrated an NFC reader and passive RFID chips into the WebApp. Now instead of clicking a dropdown box and selecting the room, you just scan the physical room onto the NFC reader to display the room."
+            },
             {
               "date": "2026-10-28",
               "displayDate": "October 28, 2026",
