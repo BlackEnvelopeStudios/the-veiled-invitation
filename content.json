@@ -102,6 +102,11 @@
           "description": "Updates pertaining to the WebApp interface and metadata.",
           "entries": [
             {
+              "date": "2026-12-17",
+              "displayDate": "December 17, 2026",
+              "text": "- Added 6 more Soul Introductions into the WebApp."
+            },
+            {
               "date": "2026-12-16",
               "displayDate": "December 16, 2026",
               "text": "- Sharing a small video of the narration and text on the introductions.",
