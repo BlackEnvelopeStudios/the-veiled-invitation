@@ -107,6 +107,11 @@
           "description": "Updates pertaining to the WebApp interface and metadata.",
           "entries": [
             {
+              "date": "2026-12-23",
+              "displayDate": "December 23, 2026",
+              "text": "- Added 14 more introductions, narrations, and Soul images. Total of 19 full introductions implemented so far."
+            },
+            {
               "date": "2026-12-17",
               "displayDate": "December 17, 2026",
               "text": "- Added 6 more Soul Introductions into the WebApp."
