@@ -30,6 +30,11 @@
           "description": "Updates pertaining to the game mechanics or storyline.",
           "entries": [
             {
+              "date": "2026-12-24",
+              "displayDate": "December 24, 2026",
+              "text": "- 3D printed 10 Soul Tokens and The Host's Token. This includes the current playtest Souls, and 7 new Souls.\n- Embedded RFID chips into tokens for scanning into the WebApp."
+            },
+            {
               "date": "2026-12-16",
               "displayDate": "December 16, 2026",
               "text": "- Designed and 3D printed \"Potion Sickness\" tokens.",
