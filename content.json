@@ -210,6 +210,11 @@
           "description": "Updates for the hardware and software development of the mechanics simulator, as well as the results of ran tests.",
           "entries": [
             {
+              "date": "2026-12-27",
+              "displayDate": "December 27, 2026",
+              "text": "- Coded The Dreadnought (Soul) into the simulator.\n- Coded The Bloat (Creature) into the simulator.\n- Ran first Soul vs. Creature combat simulation. 60 simulations ran successfully. Soul won 60 out of 60 times.\n- Coded in The Dreadnought's Thematic Artifact (Heavy Chains).\n- Coding in Blood Magic Pages. Current pages coded:\n     - Abdomen Crush\n     - Adrenaline Rush\n     - Anemia\n     - Avert Aggression\n     - Betrayal\n     - Blood Contract\n     - Burning Vengeance\n     -"
+            },
+            {
               "date": "2026-11-26",
               "displayDate": "November 26, 2026",
               "text": "- Finished all setting backups and restoration features for Simulation Cluster. Cluster is now fully ready for Simulator Software integration.\n- Working on rules and boundaries for simulations."
