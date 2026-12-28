@@ -2,7 +2,7 @@ import { readFile, mkdir, writeFile, copyFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
-import { updateLines } from './update-lines.mjs';
+import { updateItems } from './update-lines.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const output = path.join(root, 'dist');
@@ -126,6 +126,10 @@ function creatureDirectory() {
   <script src="../creatures.js" defer></script>`;
 }
 
+function renderUpdateItems(items, unmarkedLines = [], nested = false) {
+  return `<ul class="${nested ? 'update-sublist' : 'update-lines'}">${items.map(item => `<li${unmarkedLines.includes(item.index) ? ' class="update-line-unmarked"' : ''}>${escape(item.text)}${item.children.length ? renderUpdateItems(item.children, unmarkedLines, true) : ''}</li>`).join('')}</ul>`;
+}
+
 function render(page, soul = null, creature = null, updateCategory = null) {
   const detail = soul || creature;
   const prefix = detail || updateCategory ? '../../' : page ? '../' : './';
@@ -142,7 +146,7 @@ function render(page, soul = null, creature = null, updateCategory = null) {
     <section class="update-notices" aria-label="Change notices">
       ${updateCategory.entries?.length ? updateCategory.entries.map(entry => `<article class="update-entry">
         <h2><time datetime="${escape(entry.date)}">${escape(entry.displayDate)}</time></h2>
-        <ul class="update-lines">${updateLines(entry).map((line, index) => `<li${entry.unmarkedLines?.includes(index) ? ' class="update-line-unmarked"' : ''}>${escape(line)}</li>`).join('')}</ul>
+        ${renderUpdateItems(updateItems(entry), entry.unmarkedLines)}
         ${entry.image ? `<figure class="update-image">${entry.image.file.endsWith('.mp4') ? `<video controls playsinline preload="metadata" aria-label="${escape(entry.image.alt)}"><source src="../../update-images/${escape(entry.image.file)}" type="video/mp4">Your browser cannot play this video. <a href="../../update-images/${escape(entry.image.file)}">Download video</a>.</video>` : `<img src="../../update-images/${escape(entry.image.file)}" alt="${escape(entry.image.alt)}" loading="lazy" decoding="async">`}${entry.image.caption ? `<figcaption>${escape(entry.image.caption)}</figcaption>` : ''}</figure>` : ''}
       </article>`).join('\n') : '<p>No updates posted yet.</p>'}
     </section>` : creature ? `

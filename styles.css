@@ -300,6 +300,8 @@ footer span:first-child { color: var(--gold); }
 .update-lines { margin: 0; padding-left: 1em; color: var(--muted); }
 .update-lines li { padding-left: .25em; margin-bottom: .4em; }
 .update-lines li::marker { content: "- "; }
+.update-lines .update-sublist { margin: .5em 0 0; padding-left: 1.75em; list-style-type: disc; }
+.update-lines .update-sublist > li::marker { content: normal; }
 .update-image { margin: 1.25rem 0 0; }
 .update-image img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
 .update-image video { display: block; width: 100%; max-height: 75vh; background: #080809; border: 1px solid var(--line); }
